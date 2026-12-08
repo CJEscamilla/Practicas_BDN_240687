@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071426">
+  <meta name="description" content="Línea de tiempo interactiva de mi participación en el Congreso Internacional NEXT UTXJ 2026, Área de Tecnologías de la Información.">
+  <title>Mi experiencia · NEXT UTXJ 2026</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header">
+      <a class="brand" href="./" aria-label="NEXT UTXJ 2026, inicio">
+        <span class="brand-mark" aria-hidden="true">N<span>×</span></span>
+        <span class="brand-copy"><strong>NEXT UTXJ</strong><small>CONGRESO INTERNACIONAL · 2026</small></span>
+      </a>
+      <span class="header-chip">      <span class="status-dot rounded-full"></span> ÁREA DE TECNOLOGÍAS DE LA INFORMACIÓN</span>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="page-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> MI RECORRIDO · 23 — 27 NOVIEMBRE</p>
+          <h1 id="page-title">Ideas que inspiran.<br><span>Conocimiento que conecta.</span></h1>
+          <p class="hero-intro">Una mirada personal a las sesiones, conversaciones y aprendizajes que formaron parte de mi experiencia en NEXT UTXJ 2026.</p>
+          <a class="hero-link inline-flex items-center" href="#recorrido">Explorar mi recorrido <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <div class="orbit orbit-three"></div>
+          <div class="orbit-core"><span>AI</span><i></i></div>
+          <span class="orbit-label label-top">IDEAS</span>
+          <span class="orbit-label label-right">INNOVACIÓN</span>
+          <span class="orbit-label label-bottom">FUTURO</span>
+          <span class="orbit-label label-left">TECNOLOGÍA</span>
+        </div>
+      </section>
+
+      <section class="intro-strip" aria-label="Resumen del congreso">
+        <div class="intro-item"><span class="intro-icon">01</span><span><strong>4 días</strong><small>de aprendizaje</small></span></div>
+        <div class="intro-item"><span class="intro-icon">02</span><span><strong>24 actividades</strong><small>en mi recorrido</small></span></div>
+        <div class="intro-item"><span class="intro-icon">03</span><span><strong>Una mirada</strong><small>personal y crítica</small></span></div>
+        <p>Del aula al futuro digital <span aria-hidden="true">↗</span></p>
+      </section>
+
+      <section class="journey-section" id="recorrido" aria-labelledby="journey-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-line"></span> EL CONGRESO, DÍA A DÍA</p>
+            <h2 id="journey-title">Mi línea de tiempo</h2>
+            <p class="section-subtitle">Cada sesión dejó una pregunta, una idea o un reto para llevar a mis proyectos.</p>
+          </div>
+          <div class="result-count" id="result-count" aria-live="polite"></div>
+        </div>
+
+        <div class="filters" aria-label="Filtros de actividades">
+          <div class="filter-block">
+            <span class="filter-label">DÍA</span>
+            <div class="filter-options" id="day-filters" role="group" aria-label="Filtrar por día"></div>
+          </div>
+          <div class="filter-divider"></div>
+          <div class="filter-block type-filter-block">
+            <label class="filter-label" for="type-filter">TIPO DE ACTIVIDAD</label>
+            <select id="type-filter" class="type-select w-full">
+              <option value="all">Todos los tipos</option>
+              <option value="Conferencia Virtual">Conferencia Virtual</option>
+              <option value="Conferencia Presencial">Conferencia Presencial</option>
+              <option value="Taller">Taller</option>
+              <option value="Conferencia Magistral">Conferencia Magistral</option>
+              <option value="Demostración">Demostración de proyectos</option>
+            </select>
+          </div>
+          <button type="button" class="clear-filters" id="clear-filters">Limpiar filtros</button>
+        </div>
+
+        <div class="timeline" id="timeline" aria-live="polite"></div>
+        <div class="empty-state" id="empty-state" hidden>
+          <span aria-hidden="true">⌕</span>
+          <strong>No hay actividades con estos filtros</strong>
+          <p>Prueba otra combinación para volver a ver el recorrido.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="brand footer-brand" href="./">
+        <span class="brand-mark" aria-hidden="true">N<span>×</span></span>
+        <span class="brand-copy"><strong>NEXT UTXJ</strong><small>CONGRESO INTERNACIONAL · 2026</small></span>
+      </a>
+      <p>Una experiencia para aprender, compartir y seguir construyendo.</p>
+      <a class="back-top" href="#page-title">VOLVER ARRIBA ↑</a>
+    </footer>
+  </div>
+
+  <dialog class="lightbox" id="lightbox" aria-label="Visor de evidencias">
+    <button class="lightbox-close" id="lightbox-close" type="button" aria-label="Cerrar visor">×</button>
+    <button class="lightbox-nav lightbox-prev" id="lightbox-prev" type="button" aria-label="Fotografía anterior">‹</button>
+    <figure class="lightbox-figure">
+      <img id="lightbox-image" alt="" onerror="handleEvidenceError(this)">
+      <figcaption id="lightbox-caption"></figcaption>
+    </figure>
+    <button class="lightbox-nav lightbox-next" id="lightbox-next" type="button" aria-label="Fotografía siguiente">›</button>
+    <div class="lightbox-count" id="lightbox-count" aria-live="polite"></div>
+  </dialog>
+
+  <script src="./data.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
